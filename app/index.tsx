@@ -77,16 +77,18 @@ export default function Index() {
             placeholder={{ label: "Select Level", value: null }}
             style={pickerStyle}
           />
-
-          {/* Count Input */}
-          <TextInput
-            placeholderTextColor="#99999945"
-            keyboardType="number-pad"
-            style={styles.input_text}
-            placeholder="Enter question count"
-            value={data.count}
-            onChangeText={(text) => setData((prev) => ({ ...prev, count: text }))}
+          <RNSelector
+            items={[
+              { label: "5", value: 5 },
+              { label: "10", value: 10 },
+              { label: "15", value: 15 },
+              { label: "20", value: 20 },
+            ]}
+            onValueChange={(value) => setData((prev) => ({ ...prev, count: value }))}
+            placeholder={{ label: "Number of Question", value: null }}
+            style={pickerStyle}
           />
+
 
           {/* Description Textarea */}
           <TextInput
