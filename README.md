@@ -1,50 +1,87 @@
-# Welcome to your Expo app 👋
+# 🧠 Quiz Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and smart quiz platform where users can play quizzes, get instant scores, and receive feedback to improve knowledge — **no login required**!
 
-## Get started
+---
 
-1. Install dependencies
+## 🎯 Overview
 
-   ```bash
-   npm install
-   ```
+In this application, you can:
+- Play quizzes and get real-time scores.
+- Receive feedback highlighting where you got stuck.
+- Set your own difficulty level, topic, exam type, and time slot.
+- Practice efficiently and enhance your knowledge.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🧩 Problem
 
-In the output, you'll find options to open the app in a
+When preparing for exams, we often need mock tests to check our knowledge.  
+Most platforms require **login** and offer **paid access** to test features.  
+This makes the process slow and restrictive.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 💡 Solution
 
-## Get a fresh project
+This platform solves the problem by offering:
+- **Free access** — no login required.  
+- **Instant feedback** — identify your weak points.  
+- **Time-based questions** — every problem must be solved within **2 minutes**.  
+- **Custom setup** — choose difficulty, exam name, and topic freely.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## 🚀 Features
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- 🎚️ Set **Difficulty Level** – Easy, Medium, Hard  
+- 🧾 Select **Type** – University, Aptitude, Competition  
+- 🏫 Add **Exam Name**  
+- 📝 Write a **Description** (Topic details)  
+- ⏱️ Time Slot per Question (2 minutes)  
+- 📊 Get Detailed **Feedback** and performance review  
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🛠️ Tech Stack
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- ⚛️ **React Native ** – Android  
+- 🧩 **Express** – Backend  
+- 🤖 **Pollination AI** – Feedback generation   
+- ☁️ **Deployment:** Vercel, CodeSandbox  
+- 📦 **Other Packages:** Used for quiz logic, timers, and API handling  
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🧑‍💻 How It Works
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Open the application — no signup required.  
+2. Choose your quiz preferences (level, type, exam, topic).  
+3. Attempt the quiz within the time slot.  
+4. Submit answers and get instant score & AI-powered feedback.  
+5. Review mistakes and retry to improve your next score.  
+
+---
+
+## 📦 Deployment
+
+- **Frontend:** Vercel  
+- **Development Sandbox:** CodeSandbox  
+
+---
+
+## 📚 Future Improvements
+
+- Add user login for progress tracking.  
+- Leaderboard and analytics dashboard.  
+- Question bank for custom quizzes.  
+
+---
+
+## 👨‍💻 Author
+
+**Jay Kumar**  
+GitHub: [@jaykmarBCET](https://github.com/jaykmarBCET)
+
+---
+
